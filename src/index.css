@@ -1,0 +1,303 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import sophisticated typewriter fonts */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Source+Code+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Amatic+SC:wght@400;700&display=swap');
+
+/* Base typography - sophisticated typewriter style */
+* {
+  font-family: 'JetBrains Mono', 'Source Code Pro', 'Courier New', monospace;
+  letter-spacing: 0.025em;
+}
+
+/* Heading styles with typewriter aesthetic */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  text-rendering: optimizeLegibility;
+}
+
+/* Body text with refined monospace */
+p, span, div {
+  font-family: 'Source Code Pro', monospace;
+  font-weight: 400;
+  letter-spacing: 0.015em;
+  line-height: 1.6;
+}
+
+/* Button text */
+button {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+/* Input and form elements */
+input, textarea, select {
+  font-family: 'Source Code Pro', monospace;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+/* Code and technical text */
+code, pre {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.5);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 92, 246, 0.7);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Body styles */
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background: #0a0f1c;
+  font-family: 'Source Code Pro', monospace;
+}
+
+/* Glow text effect */
+.glow-text {
+  text-shadow: 
+    0 0 5px currentColor, 
+    0 0 10px currentColor, 
+    0 0 15px currentColor,
+    0 0 20px currentColor;
+  animation: textGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes textGlow {
+  from {
+    text-shadow: 
+      0 0 5px currentColor, 
+      0 0 10px currentColor, 
+      0 0 15px currentColor,
+      0 0 20px currentColor;
+  }
+  to {
+    text-shadow: 
+      0 0 10px currentColor, 
+      0 0 20px currentColor, 
+      0 0 30px currentColor,
+      0 0 40px currentColor;
+  }
+}
+
+/* Glow effect for elements */
+.glow {
+  box-shadow: 0 0 10px currentColor;
+}
+
+/* Typewriter cursor effect */
+.typewriter-cursor::after {
+  content: '|';
+  animation: blink 1s infinite;
+}
+
+/* Custom animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.pulse {
+  animation: pulse 2s infinite;
+}
+
+/* Tech-style background gradient overlays */
+.tech-gradient {
+  background: linear-gradient(
+    45deg,
+    rgba(0, 255, 65, 0.1) 0%,
+    transparent 50%,
+    rgba(0, 255, 65, 0.1) 100%
+  );
+}
+
+/* Glassmorphism effect */
+.glass {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Cyberpunk-style borders */
+.cyber-border {
+  position: relative;
+  border: 2px solid transparent;
+  background: linear-gradient(45deg, #00ff41, #00cc33) border-box;
+  background-clip: padding-box, border-box;
+}
+
+/* Terminal-style text effects */
+.terminal-text {
+  font-family: 'JetBrains Mono', monospace;
+  color: #00ff41;
+  text-shadow: 0 0 5px #00ff41;
+  background: rgba(0, 0, 0, 0.8);
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #00ff41;
+}
+
+/* Sophisticated button styles */
+.tech-button {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: 2px solid currentColor;
+  background: transparent;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.tech-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  transition: left 0.5s ease;
+}
+
+.tech-button:hover::before {
+  left: 100%;
+}
+
+/* Responsive text sizing */
+@media (max-width: 768px) {
+  .text-responsive-lg {
+    font-size: 2.5rem;
+  }
+  
+  .text-responsive-xl {
+    font-size: 3rem;
+  }
+}
+
+/* Custom focus styles */
+input:focus,
+textarea:focus,
+button:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.5);
+  border-color: #8b5cf6;
+}
+
+/* Smooth transitions for all interactive elements */
+* {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Enhanced hover effects */
+.hover-lift:hover {
+  transform: translateY(-5px);
+}
+
+.hover-glow:hover {
+  box-shadow: 0 10px 30px rgba(0, 255, 65, 0.3);
+}
+
+/* Loading animation for future use */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+/* Theme-specific scrollbar colors */
+.theme-light::-webkit-scrollbar-thumb {
+  background: rgba(0, 102, 204, 0.5);
+}
+
+.theme-light::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 102, 204, 0.7);
+}
+
+.theme-neon::-webkit-scrollbar-thumb {
+  background: rgba(255, 0, 128, 0.5);
+}
+
+.theme-neon::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 0, 128, 0.7);
+}
+
+/* Enhanced tech aesthetic */
+.scan-line {
+  position: relative;
+  overflow: hidden;
+}
+
+.scan-line::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #00ff41, transparent);
+  animation: scan 3s linear infinite;
+}
+
+@keyframes scan {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Machow Solutions - AI Automation Agency. Transform your business with intelligent automation for customer support, CRM integration, and appointment scheduling." />
+    <meta name="keywords" content="AI automation, business automation, customer support AI, CRM integration, appointment scheduling, artificial intelligence" />
+    <meta property="og:title" content="Machow Solutions - AI Automation Agency" />
+    <meta property="og:description" content="Automate Your Business. Amplify Your Growth. AI-powered solutions that reduce response times by 80%, save 15+ hours weekly, and cut no-shows by 35%." />
+    <meta property="og:type" content="website" />
+    <title>Machow Solutions - AI Automation Agency</title>
+    <style>
+      /* Prevent flash of unstyled content */
+      body {
+        background: #0f172a;
+        color: #fff;
+        margin: 0;
+        padding: 0;
+        font-family: 'JetBrains Mono', monospace;
+      }
+      
+      /* Loading animation - will be removed by React */
+      .loading {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: #8b5cf6;
+        font-family: monospace;
+        z-index: 9999;
+        font-size: 18px;
+      }
+      
+      .loading::after {
+        content: '';
+        animation: dots 1.5s infinite;
+      }
+      
+      @keyframes dots {
+        0% { content: ''; }
+        25% { content: '.'; }
+        50% { content: '..'; }
+        75% { content: '...'; }
+        100% { content: ''; }
+      }
+
+      /* Hide loading after 5 seconds as fallback */
+      .loading {
+        animation: fadeOut 0.5s ease-out 3s forwards;
+      }
+
+      @keyframes fadeOut {
+        to {
+          opacity: 0;
+          visibility: hidden;
+        }
+      }
+
+      /* Ensure root is visible */
+      #root {
+        min-height: 100vh;
+        visibility: visible;
+        opacity: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="loading">Loading Machow Solutions</div>
+    </div>
+    <script type="module" src="./src/main.tsx"></script>
+  </body>
+</html>
